@@ -1,0 +1,20 @@
+{
+  "name": "evm_py",
+  "package": "evm-python",
+  "version": "1.0.0",
+  "title": "مكتبة evm_py للغة APL",
+  "description": "مكتبة evm_py للغة APL. كلمات عربية للغة APL تلف حزمة evm_py.",
+  "entry": "evm_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "evm-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "evm_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-evm_py"
+}

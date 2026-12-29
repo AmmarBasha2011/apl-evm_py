@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة evm_py للغة APL
 
 مكتبة evm_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `evm_py`.
